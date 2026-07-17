@@ -1,1 +1,2 @@
-alert("careful");
+// alert("careful")
+console.log("hello from js")
