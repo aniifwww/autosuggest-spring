@@ -1,23 +1,24 @@
-// alert("Hello guysss");
 
-console.log("hello from JS!")
+
+
+
 
 var users = [
     {
-        "name" : "John Doe",
+        "name" : "john doe",
         "gender" : "Male",
         "img" : "john.png"
     },
     {
-        "name" : "Jane Doe",
-        "gender" : "Female",
+        "name" : "jane doe",
+        "gender" : "dawg",
         "img" : "jane.png"
     }
 ]
 
 var id = 0;
 
-function toggleUser(){
+function Toggleuser(){
     id = (id + 1)%2
     // get the elements
 
@@ -31,6 +32,6 @@ function toggleUser(){
 
     // 3: gender
     var userGender = document.getElementById("user-gender");
-    userGender.innerHTML = users[id].gender;
+    userGender.innerHTML = "Gender: " + users[id].gender;
 
 }
