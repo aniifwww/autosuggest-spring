@@ -1,7 +1,6 @@
-// alert("careful")
-console.log("hello from js")
-index.js: 
+// alert("Hello guysss");
 
+console.log("hello from JS!")
 
 var users = [
     {
@@ -32,7 +31,6 @@ function toggleUser(){
 
     // 3: gender
     var userGender = document.getElementById("user-gender");
-    userGender.innerHTML = users[id].gender;```
+    userGender.innerHTML = users[id].gender;
 
 }
-
